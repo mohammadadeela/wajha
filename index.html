@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>واجهة | صفحة لمحلك خلال 48 ساعة</title>
+<meta property="og:title" content="واجهة | صفحة لمحلك خلال 48 ساعة">
+<meta property="og:description" content="منتجاتك بأسعارها وطلب مباشر عالواتساب. جاهزة خلال 48 ساعة، وبتدفع بعد ما تعجبك.">
+<meta property="og:type" content="website">
+<meta name="description" content="صفحة لمحلك فيها منتجاتك بأسعارها وطلب عالواتساب، جاهزة خلال 48 ساعة، وبتدفع بعد ما تعجبك.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Lalezar&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a confident local shop sign, warm and plain-spoken
+   IDEA a market storefront: striped awning, shop sign, shop window, hanging price tags
+   PICTURE a phone in the shop window running a mini catalog while a WhatsApp order arrives
+   COLOUR Hebron-glass cobalt field, white, turquoise awning, tomato price tags, WhatsApp green only on order buttons
+   TYPE Lalezar (sign lettering) + IBM Plex Sans Arabic
+   LAYOUT laptop: sign across the top, pitch beside the window; phone: sign, window, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1124);--ink:light-dark(#0d1830,#e8eefc);--muted:light-dark(#4b5976,#a7b4d2);--line:light-dark(#e2e8f4,#1e2a49);--card:light-dark(#f3f6fd,#111a35);--cobalt:#1e4ccf;--deep:#163a9e;--turq:#27b5c4;--tag:#e8452f;--wa:#16924b}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lalezar,"IBM Plex Sans Arabic",Tahoma,sans-serif;font-weight:400;line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6.2vw,64px)}
+h2{font-size:clamp(28px,4vw,42px)}
+h3{font-size:23px}
+p{margin:0}
+.band{padding:clamp(36px,5vw,76px) max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+.lead{color:var(--muted);font-size:18px;max-width:60ch;margin-top:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;font:700 17px/1 "IBM Plex Sans Arabic",Tahoma,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap}
+.btn:focus-visible{outline:3px solid var(--turq);outline-offset:3px}
+.wa{background:#fff;color:var(--deep)}
+.wa:hover{background:#e8eeff}
+.ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.ghost:hover{background:rgba(255,255,255,.12)}
+.wa svg{width:22px;height:22px;flex:none}
+.hero{background:var(--cobalt);color:#fff;padding-top:0}
+.awning{display:block;width:100%;height:64px;margin-bottom:clamp(22px,3vw,40px)}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-areas:"sign win" "pitch win";gap:24px 48px}
+.sign{grid-area:sign;max-width:16ch;align-self:end}
+.pitch{grid-area:pitch;display:grid;gap:22px;align-self:start}
+.pitch p{font-size:19px;color:#e6edff;max-width:44ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.small{font-size:14.5px;color:#c9d6ff}
+.win{grid-area:win;container-type:inline-size;border-radius:26px;background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.04));border:1.5px solid rgba(255,255,255,.35);padding:28px 16px}
+.stage{position:relative;min-height:470px;display:grid;place-items:center}
+.phone{position:relative;width:250px;height:448px;border-radius:38px;background:#0a0f1d;padding:9px;box-shadow:0 18px 0 -6px rgba(5,15,50,.35)}
+.screen{height:100%;border-radius:30px;background:#fff;color:#0d1830;overflow:hidden;display:flex;flex-direction:column;font-size:12px;line-height:1.4}
+.sbar{display:flex;justify-content:space-between;align-items:center;padding:16px 14px 8px}
+.sname{font:700 15px/1 "IBM Plex Sans Arabic",Tahoma,sans-serif;color:#b4235a}
+.cart{position:relative;width:24px;height:24px}
+.cart b{position:absolute;top:-6px;left:-8px;background:var(--tag);color:#fff;border-radius:9px;font-size:10px;padding:1px 5px}
+.chips{display:flex;gap:6px;padding:0 12px 8px}
+.chips span{border:1px solid #e3d5dc;border-radius:20px;padding:3px 9px;font-size:11px;white-space:nowrap}
+.chips span:first-child{background:#b4235a;color:#fff;border-color:#b4235a}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 10px;flex:1}
+.ti{background:#fbf1f4;border-radius:12px;padding:6px 6px 8px;display:flex;flex-direction:column}
+.ti svg{width:100%;height:62px}
+.ti i{font-style:normal;font-weight:500}
+.ti em{font-style:normal;font-weight:700;color:#b4235a}
+.obar{margin:10px;background:var(--wa);color:#fff;border-radius:12px;text-align:center;padding:10px;font-weight:700}
+.bubble{position:absolute;inset-inline-end:clamp(8px,4%,40px);bottom:72px;width:212px;background:#fff;color:#0d1830;border-radius:16px 16px 4px 16px;padding:12px 14px;font-size:13px;line-height:1.5;box-shadow:0 10px 0 -4px rgba(5,15,50,.3);animation:pop .6s .5s both}
+.bubble strong{display:block;color:var(--wa);font-size:13.5px}
+.bubble small{display:block;color:#5d6a85;text-align:left;margin-top:4px;font-size:11px}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.bubble{animation:none}}
+.tags{position:absolute;top:0;inset-inline-start:8px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.tg{position:relative;background:var(--tag);color:#fff;font:700 13.5px/1.3 "IBM Plex Sans Arabic",Tahoma,sans-serif;padding:8px 12px;padding-inline-start:28px;border-radius:6px 6px 6px 18px;transform:rotate(-4deg);margin-top:34px}
+.tg::before{content:"";position:absolute;top:-34px;inset-inline-start:13px;width:1.5px;height:34px;background:rgba(255,255,255,.7)}
+.tg::after{content:"";position:absolute;top:calc(50% - 4.5px);inset-inline-start:9px;width:9px;height:9px;border-radius:50%;background:var(--cobalt)}
+.tg:nth-child(2){transform:rotate(3deg);margin-top:0}
+.tg:nth-child(2)::before{display:none}
+.sec-h{display:grid;gap:8px;margin-bottom:30px}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.chat{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.chat h3{font-size:21px}
+.chat .cap{color:var(--muted);font-size:15px;margin-bottom:6px}
+.msg{align-self:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:8px 13px;font-size:15px;max-width:85%}
+.msg.me{align-self:flex-end;background:#dff6e6;color:#0d3a1f;border-color:#bfe9cd;border-radius:14px 14px 4px 14px}
+.order{align-self:stretch;background:#dff6e6;color:#0d3a1f;border:1px solid #bfe9cd;border-radius:16px;padding:14px 16px;font-size:15px;line-height:1.8}
+.order b{color:var(--wa)}
+.pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px;padding:0;list-style:none}
+.pts li{border-top:3px solid var(--cobalt);padding-top:12px;font-size:16.5px}
+.pts strong{display:block;font-size:18px}
+.route{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;list-style:none;padding:0;margin:0;position:relative}
+.route::before{content:"";position:absolute;top:31px;inset-inline:12% 12%;border-top:3px dashed var(--turq)}
+.route li{position:relative;display:grid;gap:8px;justify-items:start}
+.route .ic{width:64px;height:64px;border-radius:50%;background:var(--cobalt);display:grid;place-items:center;box-shadow:0 0 0 6px var(--bg)}
+.route .ic svg{width:30px;height:30px}
+.route p{color:var(--muted)}
+.prices{background:var(--card)}
+.tags3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.pt{position:relative;background:var(--bg);border:1.5px solid var(--line);border-radius:10px 10px 20px 20px;padding:34px 22px 22px;display:flex;flex-direction:column;gap:10px}
+.pt::before{content:"";position:absolute;top:12px;inset-inline-start:50%;width:12px;height:12px;margin-inline-start:-6px;border-radius:50%;background:var(--card);border:1.5px solid var(--line)}
+.pt.hot{border:2.5px solid var(--tag)}
+.pt .amt{font:400 46px/1 Lalezar,Tahoma,sans-serif;color:var(--ink);white-space:nowrap}
+.pt.hot .amt{color:var(--tag)}
+.pt ul{margin:0;padding-inline-start:18px;display:grid;gap:4px}
+.pt .note{margin-top:auto;font-size:14.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px}
+.offer{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;background:var(--tag);color:#fff;border-radius:16px;padding:16px 20px;font-size:17px}
+.offer strong{font-size:19px}
+.fine{margin-top:14px;color:var(--muted);font-size:15px}
+.demo{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(22px,3vw,36px)}
+.demo .btn{background:var(--cobalt);color:#fff;justify-self:start}
+.demo .btn:hover{background:var(--deep)}
+.mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mini div{background:#fbf1f4;border-radius:14px;padding:8px;text-align:center;font-size:13.5px;color:#0d1830}
+.mini svg{width:100%;height:64px}
+.us{margin-top:14px;color:var(--muted)}
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 22px}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:700;font-size:17.5px;list-style:none;display:flex;justify-content:space-between;gap:12px;min-height:44px;align-items:center}
+summary::after{content:"+";font-size:24px;color:var(--cobalt)}
+details[open] summary::after{content:"−"}
+details p{color:var(--muted);padding-bottom:6px}
+.close{background:var(--deep);color:#fff;text-align:start}
+.partner{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;border:1.5px dashed var(--cobalt);border-radius:20px;padding:20px 22px;margin-bottom:40px}
+.partner p{color:var(--muted);max-width:62ch}
+.ptn{background:var(--cobalt);color:#fff}
+.ptn:hover{background:var(--deep)}
+.mailtxt{direction:ltr;unicode-bidi:isolate;font-weight:700;white-space:nowrap}
+.close .wrap{display:flex;flex-wrap:wrap;gap:18px 30px;align-items:center;justify-content:space-between}
+.close p{color:#dbe4ff;margin-top:8px}
+footer{padding:22px max(5vw,16px);font-size:14.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;border-top:1px solid var(--line)}
+#toast{position:fixed;inset-inline:16px;bottom:18px;margin-inline:auto;max-width:420px;background:#0d1830;color:#fff;border-radius:14px;padding:14px 18px;font-size:15px;text-align:center;opacity:0;transform:translateY(12px);transition:.25s;pointer-events:none;z-index:9}
+#toast.on{opacity:1;transform:none}
+@media (max-width:900px){
+.hgrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"sign" "win" "pitch";gap:24px}
+.route,.pts,.tags3{grid-template-columns:minmax(0,1fr)}
+.route::before{display:none}
+.demo{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+.win{padding:22px 10px 18px}
+.ba,.faq{grid-template-columns:minmax(0,1fr)}
+.ctas .btn{flex:1 1 100%}
+}
+@container (max-width:560px){
+.stage{min-height:0;display:flex;flex-direction:column;align-items:center;gap:16px}
+.tags{position:static;flex-direction:row;flex-wrap:wrap;justify-content:center;order:2}
+.tg{margin-top:0;transform:none}
+.tg::before{display:none}
+.tg:nth-child(2){transform:none}
+.bubble{position:relative;inset:auto;bottom:auto;margin-top:-70px;order:1;align-self:flex-end}
+.phone{width:min(240px,72cqi);height:auto;aspect-ratio:250/448}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <svg class="awning" width="100%" height="64" aria-hidden="true">
+    <defs><pattern id="aw" width="80" height="64" patternUnits="userSpaceOnUse"><rect width="40" height="42" fill="#ffffff"/><circle cx="20" cy="42" r="20" fill="#ffffff"/><rect x="40" width="40" height="42" fill="#27b5c4"/><circle cx="60" cy="42" r="20" fill="#27b5c4"/></pattern></defs>
+    <rect width="100%" height="64" fill="url(#aw)"/>
+  </svg>
+  <div class="band" style="padding-top:0">
+    <div class="wrap hgrid">
+      <h1 class="sign">محلّك على الإنترنت خلال 48 ساعة</h1>
+      <div class="pitch">
+        <p>صفحة باسم محلك فيها منتجاتك بأسعارها. الزبون بيختار وبيكبس، والطلبية بتوصلك كاملة عالواتساب. ما بتدفع ولا شيكل إلا لما تشوفها وتعجبك.</p>
+        <div class="ctas">
+          <a class="btn wa" href="#" data-mail="مرحبا، بدي نسخة تجريبية لصفحة محلي" data-body="اسم المحل:&#10;رابط صفحة انستغرام أو فيسبوك:&#10;شو بتبيعوا:"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 7 8.5-7"/></svg>اطلب نسخة تجريبية مجاناً</a>
+          <a class="btn ghost" href="demo.html">شوف مثال حي</a>
+        </div>
+        <p class="small">للمحلات في الضفة والقدس · ابعتلنا عالإيميل: <span class="mailtxt"></span></p>
+      </div>
+      <div class="win" aria-label="صفحة محل على الموبايل وطلبية واصلة عالواتساب">
+        <div class="stage">
+        <div class="tags"><span class="tg">جاهزة خلال 48 ساعة</span><span class="tg">بتدفع بعد ما تعجبك</span></div>
+        <div class="phone">
+          <div class="screen">
+            <div class="sbar"><span class="sname">بوتيك جوري</span><span class="cart"><svg viewBox="0 0 24 24" fill="none" stroke="#0d1830" stroke-width="1.8"><path d="M5 8h14l-1.2 11.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><b>1</b></span></div>
+            <div class="chips"><span>الكل</span><span>أحذية</span><span>شنط</span><span>شالات</span></div>
+            <div class="grid4" id="mini4"></div>
+            <div class="obar">اطلب عالواتساب</div>
+          </div>
+        </div>
+        <div class="bubble"><strong>طلبية جديدة من صفحتك</strong>صندل جلد · بيج · مقاس 38<br>₪149 + توصيل القدس ₪30<br><b>المجموع ₪179</b><small>10:42</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band">
+  <div class="wrap">
+    <div class="sec-h"><h2>الإعلان بجيب رسائل، والرسائل بتاكل يومك</h2><p class="lead">لما الأسعار والمقاسات قدّام الزبون، بيبطّل يسأل وبيبلّش يطلب.</p></div>
+    <div class="ba">
+      <div class="chat" aria-label="محادثة قبل الصفحة">
+        <h3>قبل</h3><p class="cap">نفس الأسئلة طول اليوم، وكل وحدة بدها رد</p>
+        <span class="msg">قديش سعره؟</span>
+        <span class="msg">في مقاس 39؟</span>
+        <span class="msg">شو الألوان اللي عندكم؟</span>
+        <span class="msg">قديش التوصيل للقدس؟</span>
+        <span class="msg">لسا موجود؟ قديش سعره؟</span>
+      </div>
+      <div class="chat" aria-label="محادثة بعد الصفحة">
+        <h3>بعد</h3><p class="cap">الطلبية بتوصل جاهزة، وإنت بس بتأكد</p>
+        <div class="order"><b>طلبية جديدة من صفحة بوتيك جوري</b><br>صندل جلد · بيج · مقاس 38 × 1 = ₪149<br>التوصيل: القدس ₪30<br>المجموع: ₪179<br>الاسم، رقم الجوال والعنوان مكتوبين</div>
+        <span class="msg me">تمام، بنوصلك بكرا إن شاء الله</span>
+      </div>
+    </div>
+    <ul class="pts">
+      <li><strong>أسئلة أقل</strong>السعر والمقاس واللون مكتوبين عند كل منتج.</li>
+      <li><strong>طلبية كاملة</strong>المنتج والمقاس والعنوان والمجموع بتوصلك برسالة وحدة.</li>
+      <li><strong>رابط واحد لكل إشي</strong>للبايو، للإعلانات، ولبوستر QR عالكاونتر.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-h"><h2>كيف بنشتغل</h2></div>
+    <ol class="route">
+      <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg></span><h3>ابعتلنا رابط صفحتك</h3><p>رابط انستغرام أو فيسبوك بكفي، منرتّب منه المنتجات والأسعار وبنتأكد معك. أو ابعت الصور والأسعار بالإيميل.</p></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg></span><h3>بنجهّزها خلال 48 ساعة</h3><p>صفحة باسم محلك، سريعة، بتشتغل عالموبايل والكمبيوتر.</p></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>بتشوف، بنعدّل، بتدفع</h3><p>جولتين تعديل عليها. وما في دفع قبل ما توافق إنها جاهزة.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band prices" id="prices">
+  <div class="wrap">
+    <div class="sec-h"><h2>الأسعار</h2><p class="lead">دفعة وحدة بالشيكل. الاستضافة علينا ببلاش.</p></div>
+    <div class="tags3">
+      <div class="pt hot"><h3>صفحة المحل</h3><span class="amt">₪299</span><ul><li>لحد 12 منتج أو خدمة بأسعارها</li><li>زر طلب عالواتساب</li><li>موقع المحل عالخريطة وساعات الدوام</li><li>روابط انستغرام وفيسبوك</li><li>بوستر QR للكاونتر</li></ul><p class="note">جاهزة خلال 48 ساعة · بتدفع بعد ما توافق</p></div>
+      <div class="pt"><h3>كتالوج وسلة واتساب</h3><span class="amt">₪690</span><ul><li>لحد 80 منتج مقسّمة أقسام</li><li>مقاسات وألوان لكل منتج</li><li>سلة بتبعت الطلبية كاملة عالواتساب</li><li>مناطق التوصيل وأسعارها</li><li>عربي وإنجليزي، وبكسل ميتا لإعلاناتك</li></ul><p class="note">جاهز خلال 5 أيام · ₪150 عربون والباقي بعد الموافقة</p></div>
+      <div class="pt"><h3>متجر كامل</h3><span class="amt">من ₪1,900</span><ul><li>لوحة تحكم إلك</li><li>مخزون وطلبيات وتقارير مبيعات</li><li>عروض وكوبونات</li></ul><p class="note">بعرض سعر حسب المحل · استضافة المتجر على حسابك</p></div>
+    </div>
+    <div class="offer"><strong>عرض الإطلاق</strong><span>أول 5 محلات بياخدوا صفحة المحل بـ ₪199، مقابل رأيهم الصريح بالشغل.</span></div>
+    <p class="fine">عناية شهرية اختيارية ₪49: تغيير أسعار ومنتجات وتعديلات صغيرة، وإحنا بنتابع إن الصفحة شغالة. الدومين باسم محلك اختياري، وبتدفعه مباشرة للشركة اللي بتحجزه.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap demo">
+    <div style="display:grid;gap:14px">
+      <h2>جرّب بإيدك قبل ما تحكي معنا</h2>
+      <p class="lead" style="margin:0">ادخل على صفحة بوتيك جوري: اختار لون ومقاس، حط بالسلة، وشوف الرسالة اللي بتوصل لصاحب المحل.</p>
+      <a class="btn" href="demo.html">افتح المثال الحي</a>
+      <p class="us">بوتيك جوري محل خيالي للتوضيح. وإحنا كمان أصحاب محل أحذية، وبنبيع أونلاين من متجر عملناه بإيدينا، فبنعرف شو بيلزم المحل.</p>
+    </div>
+    <div class="mini" id="mini3" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="partner"><div><h3>بتدير صفحات محلات أو وكالة تسويق؟</h3><p>منبني المواقع لزباينكم باسمكم وبأسعار جملة، وبنسلّم خلال 48 ساعة. إنتو بتبيعوا، وإحنا بنبني.</p></div><a class="btn ptn" href="#" data-mail="أسعار الجملة للوكالات" data-body="اسم الوكالة أو الصفحة:&#10;كم زبون عندكم تقريباً:&#10;شو نوع الزباين (محلات، مطاعم، عيادات...):">اطلب أسعار الجملة</a></div>
+    <div class="sec-h"><h2>أسئلة بتتكرر</h2></div>
+    <div class="faq">
+      <details><summary>شو لازم أبعت؟</summary><p>رابط صفحتك على انستغرام أو فيسبوك، رقم الواتساب اللي بتوصل عليه الطلبيات، وموقع المحل. الباقي علينا، وبنتأكد معك من كل سعر قبل ما ننشر.</p></details>
+      <details><summary>إذا ما عجبتني؟</summary><p>بنعدّل جولتين. وإذا برضه ما عجبتك صفحة المحل، ما بتدفع إشي.</p></details>
+      <details><summary>بقدر أغيّر الأسعار بعدين؟</summary><p>أكيد. ابعتلنا التغيير عالواتساب، أو خذ العناية الشهرية وإحنا بنتابع كل التغييرات.</p></details>
+      <details><summary>وين بتكون الصفحة؟</summary><p>على رابط سريع وآمن (https) ببلاش. وإذا بدك دومين باسم محلك، بنساعدك تحجزه وبنربطه.</p></details>
+      <details><summary>كيف بدفع؟</summary><p>تحويل بنكي أو جوال باي أو بال باي، بالشيكل، وبس بعد ما توافق إن الصفحة جاهزة.</p></details>
+      <details><summary>بتنفع مع إعلانات فيسبوك وانستغرام؟</summary><p>آه. الرابط بينحط بالإعلان وبالبايو، وبباقة الكتالوج منركّب بكسل ميتا عشان تعرف مين طلب من الإعلان.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="band close">
+  <div class="wrap">
+    <div><h2>جاهز تشوف محلك أونلاين؟</h2><p>ابعتلنا اسم المحل ورابط صفحته، ومنبعتلك نسخة تجريبية مجانية. <span class="mailtxt"></span></p></div>
+    <a class="btn wa" href="#" data-mail="مرحبا، بدي أشوف محلي أونلاين" data-body="اسم المحل:&#10;رابط صفحة انستغرام أو فيسبوك:&#10;شو بتبيعوا:"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 7 8.5-7"/></svg>راسلنا عالإيميل</a>
+  </div>
+</section>
+<footer><span>واجهة · مواقع للمحلات في الضفة والقدس</span><span class="mailtxt"></span><span>تحويل بنكي · جوال باي · بال باي</span></footer>
+
+<script>
+{
+const art = {
+  heel: c => `<ellipse cx="60" cy="80" rx="44" ry="5" fill="#000" opacity=".08"/><path d="M14 66c0-9 8-14 20-14h24c13 0 21-8 27-20h8c3 0 5 2 5 5v30c0 3-2 5-5 5h-6l-2-14c-6 9-17 14-33 14H19c-3 0-5-2-5-6z" fill="${c}"/><path d="M89 72h6l-2 12h-3z" fill="${c}"/><path d="M14 66c0-9 8-14 20-14h24" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="2"/>`,
+  sneaker: c => `<ellipse cx="60" cy="80" rx="46" ry="5" fill="#000" opacity=".08"/><path d="M12 64c0-10 8-14 18-14h18c6-7 14-14 24-14h14c8 0 14 6 16 14l2 10c1 5-2 8-7 8H18c-4 0-6-2-6-4z" fill="${c}"/><rect x="12" y="66" width="94" height="8" rx="4" fill="#fff" stroke="#000" stroke-opacity=".15"/><path d="M58 44l8 8M64 40l8 8M70 38l8 8" stroke="#000" stroke-opacity=".3" stroke-width="2" stroke-linecap="round"/>`,
+  boot: c => `<ellipse cx="60" cy="82" rx="44" ry="5" fill="#000" opacity=".08"/><path d="M42 12h32l2 40c10 2 22 6 26 14 2 4-1 8-6 8H24c-4 0-6-2-6-6 0-8 12-12 22-14z" fill="${c}"/><rect x="66" y="74" width="12" height="8" fill="${c}"/><path d="M42 20h32" stroke="#000" stroke-opacity=".18" stroke-width="2"/>`,
+  bag: c => `<ellipse cx="60" cy="84" rx="42" ry="5" fill="#000" opacity=".08"/><path d="M42 38c0-20 36-20 36 0" fill="none" stroke="${c}" stroke-width="5"/><path d="M24 38h72l6 40c0 3-2 5-5 5H23c-3 0-5-2-5-5z" fill="${c}"/><rect x="54" y="46" width="12" height="7" rx="2" fill="#fff" opacity=".7"/>`,
+  clutch: c => `<ellipse cx="60" cy="80" rx="44" ry="5" fill="#000" opacity=".08"/><path d="M16 40h88v32c0 3-2 5-5 5H21c-3 0-5-2-5-5z" fill="${c}"/><path d="M16 40l44 20 44-20" fill="${c}" stroke="#000" stroke-opacity=".2" stroke-width="2"/><circle cx="60" cy="60" r="4" fill="#fff" opacity=".8"/>`,
+  scarf: c => `<path d="M20 22c20-10 40 12 60 2 10-5 18-3 22 2l-6 44c-6-4-14-4-22 0-18 10-34-10-50 0z" fill="${c}"/><path d="M30 70v8M38 66v10M46 68v9M54 72v8" stroke="${c}" stroke-width="2"/><path d="M26 34c18-6 34 10 52 2" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>`
+};
+const pic = (k, c) => `<svg viewBox="0 0 120 90" aria-hidden="true">${art[k](c)}</svg>`;
+const four = [['heel','#d8b48a','صندل جلد','₪149'],['bag','#b9783f','شنطة كتف','₪199'],['sneaker','#e9a8bd','سنيكرز','₪159'],['scarf','#8e2443','شال صوف','₪69']];
+document.getElementById('mini4').innerHTML = four.map(([k,c,n,pr]) => `<div class="ti">${pic(k,c)}<i>${n}</i><em>${pr}</em></div>`).join('');
+const three = [['boot','#7a4a2b','بوت شتوي ₪229'],['clutch','#d4ad55','شنطة سهرة ₪129'],['heel','#2a2a2e','كعب سهرة ₪179']];
+document.getElementById('mini3').innerHTML = three.map(([k,c,t]) => `<div>${pic(k,c)}${t}</div>`).join('');
+const EMAIL = ['mohammadadeela+wajha', 'gmail.com'].join('@');
+document.querySelectorAll('.mailtxt').forEach(el => { el.textContent = EMAIL; });
+document.querySelectorAll('a[data-mail]').forEach(a => {
+  a.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(a.dataset.mail) + '&body=' + encodeURIComponent(a.dataset.body || '');
+});
+}
+</script>
+</body>
+</html>
