@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohammadadeela.github.io/wajha/sitemap.xml
